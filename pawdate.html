@@ -26,52 +26,62 @@
 <div class="wrap">
   <div class="app">PawDate</div>
   <h1>Gizlilik Politikası</h1>
-  <pre>Son güncelleme: 08.09.2026
+  <pre>Son güncelleme: 22.12.2026
 
-PawDate (&quot;biz&quot;) olarak gizliliğinize önem veriyoruz. Bu Gizlilik Politikası, Uygulama&#x27;yı kullanırken hangi verileri, neden topladığımızı ve nasıl koruduğumuzu açıklar. Türkiye&#x27;deki kullanıcılar için ayrıca ayrı bir KVKK Aydınlatma Metni sunulmaktadır.
+PawDate ("biz") olarak gizliliğinize önem veriyoruz. Bu Gizlilik Politikası, Uygulama'yı kullanırken hangi verileri, neden topladığımızı, kimlerle paylaştığımızı ve nasıl koruduğumuzu açıklar. Türkiye'deki kullanıcılar için ayrıca KVKK Aydınlatma Metni sunulmaktadır.
 
 1. TOPLADIĞIMIZ VERİLER
-• Hesap bilgileri: e-posta adresi, ad-soyad (Apple/Google ile girişte sağlanan bilgiler dahil)
-• Kimlik doğrulama sağlayıcı bilgisi (Apple Sign in / Google ile giriş token&#x27;ı — şifrenizi biz saklamayız)
-• Hayvan/profil fotoğrafları (kamera veya fotoğraf kitaplığından)
-• Konum verisi: yakınınızdaki diğer hayvan sahiplerini gösterebilmek ve &quot;karşılaşma&quot; bildirimleri üretebilmek için konumunuz arka planda periyodik olarak sunucularımıza gönderilir; bu veri yalnızca yakınlık/eşleşme hesaplaması için kullanılır ve başka kullanıcılarla doğrudan (tam koordinat olarak) paylaşılmaz
-• Eşleşme sonrası mesajlaşma içeriği (bu özellik aktifleştiğinde)
-• Gezdirme/Pet Taksi talebi bilgileri: evcil hayvan adı ve türü, talep süresi, buluşma yeri ve not olarak girdiğiniz serbest metin, talep durumu
-• Gönüllü kazanç verileri (yalnızca gönüllü gezdirici olarak hizmet verirseniz): tamamlanan talep başına brüt tutar, platform komisyonu ve net kazanç tutarı, işlem tarihi — bu sürümde gerçek bir ödeme tahsilatı yapılmadığından yalnızca hesaplanan tutarlar kayda geçer
-• Kullanım verileri: uygulama içi etkileşimler, eşleşme/beğeni geçmişi, abonelik durumu
-• Satın alma verisi: abonelik durumu (ödeme kartı bilgileriniz bize değil, doğrudan Apple&#x27;a gider)
+• Hesap bilgileri: e-posta adresi, görünen ad, doğum tarihi (yaş kontrolü için; profilinizde gösterilmez), isteğe bağlı telefon numarası
+• Giriş bilgisi: Apple veya Google ile girişte sağlayıcının ilettiği kimlik bilgisi (şifreniz Firebase Authentication tarafından şifrelenmiş olarak saklanır, biz göremeyiz)
+• Hayvan profili: ad, tür, ırk, yaş, cinsiyet, kişilik, aşı/kısırlaştırma durumu, aşı ve kilo kayıtları, mikroçip numarası (girerseniz)
+• Fotoğraflar: hayvan ve sahip fotoğrafları, story'ler ve snap'ler
+• Konum verisi: yakınınızdaki hayvanları göstermek, mesafeyi hesaplamak ve "karşılaşma" bildirimleri üretmek için konumunuz sunucuya gönderilir: uygulama açıkken en sık 250 metrede ya da 10 dakikada bir, izin verirseniz arka planda yalnız belirgin yer değişikliklerinde. Profilinizde yalnız yaklaşık konumunuz (yaklaşık 200 metreye yuvarlanmış) saklanır; diğer kullanıcılar tam konumunuzu değil, yaklaşık mesafeyi görür. Profil görünürlüğünü "Sadece eşleşmeler" yaparsanız Keşfet, harita ve karşılaşmalarda görünmezsiniz; "Gizli" yaparsanız konumunuz hiç paylaşılmaz. Kayıp hayvan ilanlarında sizin girdiğiniz bölge ve iletişim numarası herkese gösterilir. Gezdirme talebindeki telefon numaranız yalnız sizin onayladığınız gezdiriciye gösterilir.
+• Mesajlar ve buluşma teklifleri (eşleştiğiniz kişilerle)
+• Gezdirme, Pet Taksi ve otel talepleri: hayvan adı/türü, tarih, buluşma yeri, iletişim numarası, notlar
+• İşletme başvurusu (gönderirseniz): işletme adı, yetkili adı, telefon, e-posta, şehir, mesaj ve isteğe bağlı vergi/MERSİS no. Başvurular uygunluk için otomatik değerlendirilir: işletme adı, türü, şehri ve mesajı yapay zekâ (Anthropic) ile ön incelemeden geçer; telefon ve e-posta bu incelemeye gönderilmez. Nihai karar insan tarafından verilir ve başvurular 12 ay sonra silinir.
+• Kullanım verileri: beğeni/geçme kayıtları, eşleşmeler, engellemeler, şikayetler, Boost kullanımı, abonelik durumu
+• Bildirim anahtarı: anlık bildirim gönderebilmek için cihazınıza ait bildirim kimliği
+Ödeme kartı bilgileriniz bize değil, doğrudan Apple'a gider.
 
-2. VERİLERİ NEDEN İŞLİYORUZ
-• Hesabınızı oluşturmak ve giriş yapmanızı sağlamak
-• Yakınınızdaki diğer hayvan sahipleriyle eşleşme/keşif özelliğini sunmak
-• Gezdirme/Pet Taksi taleplerinin oluşturulmasını ve gönüllü gezdiricilerle eşleştirilmesini sağlamak, gönüllü kazanç/komisyon hesaplarını yürütmek
-• Abonelik sistemini yönetmek
-• Hizmeti geliştirmek, hata ayıklamak, kötüye kullanımı ve sahte hesapları önlemek
+2. CİHAZDA İŞLENEN VERİLER
+Fotoğrafta hayvan olup olmadığının kontrolü ve aşı kartının okunması cihazınızda (Apple Vision) yapılır; aşı kartı fotoğrafı hiçbir yere yüklenmez.
+
+3. VERİLERİ NEDEN İŞLİYORUZ
+• Hesabınızı oluşturmak, giriş yapmanızı ve yaş şartını kontrol etmeyi sağlamak
+• Yakınınızdaki hayvan sahipleriyle keşif, eşleşme ve mesajlaşmayı sunmak
+• Gezdirme, rezervasyon ve kayıp hayvan özelliklerini çalıştırmak
+• Aşı hatırlatmaları ve diğer bildirimleri göndermek
+• Abonelikleri ve satın alımları yönetmek
+• Güvenliği sağlamak: şikayetleri incelemek, sahte hesapları ve kötüye kullanımı önlemek
 • Yasal yükümlülüklerimizi yerine getirmek
+Verilerinizi reklam amacıyla kullanmayız, satmayız ve sizi diğer şirketlerin uygulama ve sitelerinde izlemeyiz.
 
-3. ÜÇÜNCÜ TARAF HİZMET SAĞLAYICILAR
-Verileriniz aşağıdaki alt yüklenicilerle, yalnızca belirtilen amaçla paylaşılabilir:
-• Firebase (Google) — kimlik doğrulama
-• Apple (Sign in with Apple, App Store ödemeleri)
-• Uygulamamızın kendi sunucu altyapısı — eşleşme/konum/mesajlaşma verilerinin işlenmesi için
-Bu sağlayıcıların kendi gizlilik politikaları geçerlidir.
+4. HİZMET SAĞLAYICILAR
+Verileriniz yalnızca hizmeti sunmak için şu sağlayıcılar tarafından işlenir:
+• Google Firebase (Authentication, Cloud Firestore, Cloud Messaging, Cloud Functions, Crashlytics, App Check) — giriş, verilerin saklanması, bildirimler, çökme raporları (kimliğinizle eşleştirilmez) ve uygulamanın güvenliği; sunucular yurt dışında olabilir
+• RevenueCat — abonelik ve satın alma doğrulaması (kullanıcı kimliği ve satın alma geçmişi; ödeme bilgileriniz Apple'da kalır)
+• Apple — Apple ile Giriş, App Store ödemeleri, Apple Haritalar (yakındaki işletme araması için konumunuz Apple'a iletilir)
+• Google — Google ile Giriş (bu yöntemi seçerseniz)
+• Anthropic — işletme başvurularının ön değerlendirmesi (yalnız işletme adı, türü, şehri ve mesajı)
+• Microsoft — işletme başvurularına e-posta yanıtı (Outlook)
+Bu sağlayıcıların kendi gizlilik politikaları da geçerlidir.
 
-4. VERİ SAKLAMA SÜRESİ
-Verileriniz, hesabınız aktif olduğu sürece ve yasal yükümlülüklerimizin gerektirdiği süre boyunca saklanır. Hesap silme talebinizde, yasal saklama zorunlulukları dışındaki veriler (fotoğraf, konum geçmişi, mesajlar dahil) makul sürede silinir.
+5. SAKLAMA SÜRESİ VE HESAP SİLME
+Verileriniz hesabınız açık olduğu sürece saklanır. Story'ler 24 saat sonra herkese görünmez olur. Profil › Ayarlar › Hesabı Sil ile hesabınızı sildiğinizde hayvan profilleriniz, fotoğraflarınız, eşleşmeleriniz, mesajlarınız, story'leriniz, talepleriniz ve konum kayıtlarınız silinir. Yasal olarak saklanması zorunlu kayıtlar bu süre boyunca tutulabilir.
 
-5. HAKLARINIZ
-Verilerinize erişim, düzeltme, silme talep etme ve işlemeye itiraz etme hakkına sahipsiniz. Talepleriniz için: byte.devstudio@outlook.com
+6. HAKLARINIZ
+Verilerinize erişme, düzeltme, silme, taşınabilirlik ve işlemeye itiraz etme haklarına sahipsiniz. Konum, kamera, fotoğraf ve bildirim izinlerini istediğiniz zaman iPhone Ayarlar'dan kapatabilirsiniz. Talepleriniz için: byte.devstudio@outlook.com
 
-6. VERİ GÜVENLİĞİ
-Verilerinizi korumak için makul teknik ve idari önlemler alıyoruz; ancak internet üzerinden hiçbir iletimin %100 güvenli olmadığını unutmayın.
+7. VERİ GÜVENLİĞİ
+Veriler aktarım sırasında şifrelenir ve erişim kurallarıyla korunur; ancak internet üzerinden hiçbir iletim %100 güvenli değildir.
 
-7. ÇOCUKLARIN GİZLİLİĞİ
-Uygulama 13 yaş altı kullanıcılara yönelik değildir; bu yaş grubundan bilerek veri toplamayız.
+8. ÇOCUKLAR
+Uygulama 18 yaş altındakilere yönelik değildir; bu yaş grubundan bilerek veri toplamayız.
 
-8. DEĞİŞİKLİKLER
+9. DEĞİŞİKLİKLER
 Bu politika güncellenebilir; önemli değişiklikler Uygulama içinden duyurulur.
 
-9. İLETİŞİM
+10. İLETİŞİM
 Berk Aktuna — byte.devstudio@outlook.com</pre>
   <footer>Bu sayfa PawDate mobil uygulamasının Gizlilik Politikası metnini içerir.</footer>
 </div>
