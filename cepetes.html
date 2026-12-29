@@ -27,45 +27,67 @@
   <div class="app">Cepteş</div>
   <h1>Gizlilik Politikası</h1>
   <p>Türkçe · <a href="cepetes-en.html" lang="en">English</a> · <a href="cepetes-de.html" lang="de">Deutsch</a> · <a href="cepetes-fr.html" lang="fr">Français</a> · <a href="cepetes-es.html" lang="es">Español</a></p>
-  <pre>Son güncelleme: 25.12.2026
+  <pre>Son güncelleme: 29.12.2026
 
-Bu Gizlilik Politikası, Cepteş uygulamasını kullanırken hangi verilerin nerede ve nasıl işlendiğini açıklar.
+Bu Gizlilik Politikası, Cepteş'i kullanırken hangi verilerinin neden, nerede ve ne kadar süre işlendiğini açıklar. Verilerinden sorumlu kişi Berk Aktuna'dır (<a href="mailto:byte.devstudio@outlook.com">byte.devstudio@outlook.com</a>).
 
 1. HESAP VERİLERİ
-Ad-soyad, e-posta (ve varsa Apple/Google giriş bilgisi), doğum tarihi ve cinsiyet seçimin toplanır. Kimlik doğrulama için Firebase Authentication kullanılır. Doğum tarihini ve cinsiyet seçimini partnerin göremez; adını görür.
+Adın, e-posta adresin (ve varsa Apple/Google giriş bilgin), doğum tarihin ve cinsiyet seçimin toplanır. Bunlar hesap açmak için zorunludur: doğum tarihi yaş sınırını uygulamak, cinsiyet seçimi sana uygun sağlık ekranlarını göstermek için kullanılır. Kimlik doğrulama için Firebase Authentication kullanılır. Sana verilen rastgele kullanıcı kimliği, verdiğin izinler ve bunların zamanı da saklanır. Partnerin adını görür; doğum tarihini, cinsiyet seçimini ve e-postanı göremez.
 
-2. PARTNERİNLE PAYLAŞILAN VERİLER
-İlişki günü, anılar ve fotoğrafları, Şipşak fotoğrafları, görevler ve puanlar, harcamalar, alışveriş, dilek ve çalma listesi, özel günler, ortak takvim planları, çizimler, oyun hamleleri ve cevapları, ortak sanal evcil hayvanınız, o günkü ruh hali seçimin (geçmişi tutulmaz), günlük soru cevapları ve uygulama içi bildirimler Firebase Firestore/Storage'da saklanır; bunlara yalnızca sen ve eşleştiğin partnerin erişebilir. Bildirim izni verirsen partnerinden gelen bildirimleri iletebilmek için telefonunun bildirim adresi (Firebase Cloud Messaging) ve uygulama dilin saklanır; hesabını sildiğinde silinir. Kilit ekranı kartını açarsan sıradaki planınızın adı telefonunun kilit ekranında görünür. Bir içeriği şikâyet edersen kim olduğun, içerik ve seçtiğin neden incelenmek üzere kaydedilir; partnerin bunu göremez.
+2. PARTNERİNLE PAYLAŞTIĞIN VERİLER
+İlişki günü, anılar ve fotoğrafları, Şipşak fotoğrafları, görevler ve puanlar, harcamalar, alışveriş, dilek ve çalma listesi, özel günler, ortak takvim planları, çizimler, oyun hamleleri ve cevapları, ortak sanal evcil hayvanınız, o günkü ruh hali seçimin (geçmişi tutulmaz), günlük soru cevapları ve uygulama içi bildirimler Firebase sunucularında saklanır ve o bağlantıdaki iki kişiye gösterilir. Partnerin de anı, fotoğraf veya not eklerken senin hakkında bilgi girebilir; bu bilgiler de aynı şekilde saklanır.
+Fotoğrafların yüklenmeden önce yeniden kaydedilir; çekildiği yerin konum bilgisi gönderilmez.
+En fazla beş kişiyle bağlantı kurabilirsin. Bağlantı sayın saklanır; bağlantı kurduğun kişiler ve davet kodunu giren kişi başka bağlantıların olduğunu görür, kim olduklarını ve onlarla paylaştıklarını göremez. Bir bağlantıyı gizlersen bu bilgi yalnızca kendi telefonunda tutulur.
+Bildirim izni verirsen partnerinden gelen bildirimleri iletebilmek için telefonunun bildirim adresi (Firebase Cloud Messaging), telefonunun türü ve uygulama dilin saklanır. Kilit ekranı kartını açarsan sıradaki planınızın adı telefonunun kilit ekranında görünür.
+Bir içeriği şikâyet edersen kullanıcı kimliğin, bağlantının ve içeriğin kimliği, seçtiğin neden ve zaman kaydedilir; partnerin bunu göremez.
 
 3. SAĞLIK VERİLERİ
-Regl, hamilelik ve sağlık kontrolü kayıtların telefonunda saklanır. Regl ve hamilelik ekranları yalnızca açık rızanla çalışır. Paylaşımı sen açarsan partnerin, regl döneminin başladığına dair bir bildirimi veya tahmini doğum tarihini görür; bu bilgi Firestore'a yazılır. Regl tarihlerin paylaşılmaz. Sağlık verileri reklam için kullanılmaz.
+Regl, hamilelik ve sağlık kontrolü kayıtların telefonunda saklanır, bize gönderilmez. Bu ekranlar yalnızca açık rızanla çalışır. Paylaşımı ayrıca açarsan "regl dönemi başladı" bildirimi veya tahmini doğum tarihi Firebase sunucularına yazılır ve partnerine gösterilir; bildirimin gönderildiği zaman da kaydedilir. Girdiğin regl tarihleri gönderilmez. İznini Ayarlar &gt; Rıza ve İzin Yönetimi bölümünden geri alırsan telefonundaki regl, hamilelik ve sağlık kontrolü kayıtları, paylaştığın tahmini doğum tarihi ve gönderdiğin regl bildirimleri silinir; yalnızca son bildirimin gönderilme zamanı, bağlantının kayıtlarıyla birlikte silinene kadar kalır. Sağlık verileri reklam için kullanılmaz.
 
-4. TOPLADIĞIMIZ DİĞER VERİLER
-• Satın alma/abonelik durumu (ödeme kartı bilgileri bize değil, doğrudan Apple'a veya Google Play'e gider). Çift planında, planın bitiş tarihi sunucumuzda saklanır ve eşleştiğin partnerin tarafından görülebilir.
-• Cihaz ve reklam verisi (Android): ücretsiz sürümde reklam gösterebilmek için Google AdMob cihaz ve bağlantı bilgisi işler. Reklam kimliğin okunmaz, reklamlar kişiselleştirilmez.
-• Cihaz ve reklam verisi (iPhone): reklam kimliği (App Tracking Transparency izni istenir, reddedilirse uygulama aynı şekilde çalışmaya devam eder)
-Uygulama konumunu istemez ve toplamaz.
+4. DİĞER VERİLER
+• Abonelik: abonelik durumun ve kullanıcı kimliğin RevenueCat'te tutulur. Kart bilgilerini biz görmeyiz, ödemeyi Apple/Google Play alır. Çift planının bitiş tarihi sunucumuzda saklanır ve eşleştiğin partnerin tarafından görülebilir.
+• Reklam (iPhone): ücretsiz sürümde reklam göstermek için Google AdMob cihaz ve bağlantı bilgini (ör. IP adresi) işler. Reklam kimliğin yalnızca takip izni (App Tracking Transparency) verirsen kullanılır; vermezsen uygulama aynı şekilde çalışır.
+• Reklam (Android): ücretsiz sürümde reklam göstermek için Google AdMob cihaz ve bağlantı bilgini (ör. IP adresi) işler. Reklam kimliğine erişim izni istemeyiz ve reklamların kişiselleştirilmemesini isteriz. Google; reklam sıklığını sınırlamak, ölçüm yapmak ve sahte trafiği önlemek için cihazındaki başka teknik bilgileri kullanabilir.
+Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklam istenmeden önce Google'ın izin ekranı gösterilir; seçimini Ayarlar'dan değiştirebilirsin.
+• Hata ve güvenlik: uygulama çökerse cihaz modeli, sistem sürümü ve hata ayrıntıları rastgele bir kurulum kimliğiyle Firebase Crashlytics'e gönderilir; adın veya kullanıcı kimliğin eklenmez. Firebase App Check, isteğin gerçek uygulamadan geldiğini doğrular.
+Uygulama konum izni istemez ve konumunu kaydetmez. Google, reklam gösterirken IP adresinden bulunduğun bölgeyi yaklaşık olarak tahmin edebilir.
 
-5. ÜÇÜNCÜ TARAF HİZMET SAĞLAYICILAR
-• Firebase (Google) — kimlik doğrulama, veritabanı, dosya depolama, kimliğinizle eşleştirilmeyen çökme raporları (Crashlytics) ve uygulama güvenliği (App Check)
+5. VERİLERİNİ NEDEN İŞLİYORUZ
+• Sözleşmemiz gereği: hesabını, ortak kayıtlarını, bildirimlerini ve aboneliğini yürütmek için.
+• Açık rızanla: regl, hamilelik ve sağlık kontrolü kayıtları, Şipşak fotoğrafları ve izin verirsen reklam kimliğin (iPhone). Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklam için cihazında bilgi saklanması ve okunması da iznine bağlıdır.
+• Meşru menfaatimiz gereği: hataları gidermek, uygulamayı kötüye kullanıma karşı korumak, şikâyetleri incelemek ve ücretsiz sürümü reklamla sürdürmek için.
+Verilerini satmayız. Hakkında yalnızca otomatik sistemlerle hukuki sonuç doğuran bir karar vermeyiz.
+
+6. KİMLER ERİŞİR, NEREDE SAKLANIR
+Ortak kayıtlarını yalnızca o bağlantıdaki iki kişi uygulamada görür. Veriler aktarılırken ve sunucuda şifrelenir ancak uçtan uca şifreli değildir: Berk Aktuna teknik olarak erişebilir ve bunu yalnızca şikâyet incelemek, hata veya güvenlik sorunu gidermek ya da senin talebini yerine getirmek için yapar.
+Şu hizmet sağlayıcılar kullanılır:
+• Firebase (Google) — kimlik doğrulama, veritabanı, dosya depolama, bildirim, çökme raporu ve uygulama güvenliği
 • Google AdMob — reklam gösterimi
 • RevenueCat — abonelik yönetimi
-• Apple — App Store ödemeleri
+• Apple — App Store ödemeleri ve Apple ile giriş
 • Google Play — abonelik ödemeleri
+Bu şirketlerin sunucuları yurt dışındadır. Veritabanımız Amerika Birleşik Devletleri'ndedir; bu nedenle verilerin yurt dışına aktarılır. Google ve RevenueCat'in veri işleme koşullarında, Avrupa Ekonomik Alanı'ndan yapılan aktarımlar için Avrupa Komisyonu'nun standart sözleşme maddeleri yer alır; bunlara nasıl ulaşacağını bize sorabilirsin. Kanunen yetkili bir makam isterse veriler o makama da verilebilir.
 
-6. SAKLAMA VE SİLME
-Ayarlar &gt; Hesabı Sil ile hesabın, profilin ve o anki eşleşmendeki ortak kayıtlar ikiniz için de kalıcı olarak silinir. Eşleşmeyi kaldırdığında ortak kayıtlar iki tarafa da kapanır ancak kendiliğinden silinmez; silinmesi için aşağıdaki adrese yazabilirsin.
+7. SAKLAMA VE SİLME
+Verilerin hesabın açık olduğu sürece saklanır. Ayarlar &gt; Hesabı Sil ile hesabın, profilin, bildirim adresin ve açık bağlantılarındaki ortak kayıtlar iki taraf için de kalıcı olarak silinir.
+Hesap silindiğinde şunlar kendiliğinden silinmez:
+• Kapanan bağlantının içeriği boşaltılmış kaydı: iki rastgele kullanıcı kimliği, davet kodu ve kapanış zamanı.
+• Şikâyet kayıtları: inceleme ve olası hukuki süreç bitene kadar.
+• Daha önce kaldırdığın eşleşmelerin ortak kayıtları: eşleşmeyi kaldırdığında iki tarafa da kapanır; aranızdaki olası bir şikâyet veya uyuşmazlık için, biriniz silinmesini isteyene kadar saklanır.
+• RevenueCat'teki abonelik kaydı: satın alma ve iade işlemlerini izleyebilmek için, sen silinmesini isteyene kadar.
+Bunların silinmesini <a href="mailto:byte.devstudio@outlook.com">byte.devstudio@outlook.com</a> adresinden istediğin zaman isteyebilirsin; saklamamızı gerektiren kanuni bir neden yoksa sileriz. Hesabını silmek aboneliğini iptal etmez.
 
-7. HAKLARINIZ
-Verilerinize erişim, düzeltme, silme talep etme hakkına sahipsiniz. Talepleriniz için: <a href="mailto:byte.devstudio@outlook.com">byte.devstudio@outlook.com</a>
+8. HAKLARIN
+Verilerine erişmeyi, düzeltilmesini, silinmesini ve hakkındaki diğer bilgileri <a href="mailto:byte.devstudio@outlook.com">byte.devstudio@outlook.com</a> adresinden isteyebilirsin; en geç 30 gün içinde ücretsiz yanıtlarız. Verdiğin izni istediğin zaman geri alabilirsin; bu, öncesindeki işlemeyi geçersiz kılmaz. Türkiye'deki haklarının tam listesi KVKK Aydınlatma Metni'ndedir.
+Avrupa Ekonomik Alanı'ndaysan GDPR uyarınca işlemenin kısıtlanmasını isteme, itiraz etme, verilerini taşınabilir biçimde alma ve yetkili veri koruma makamına şikâyette bulunma hakların da vardır.
 
-8. ÇOCUKLARIN GİZLİLİĞİ
-Uygulama 13 yaş altı kullanıcılara yönelik değildir.
+9. ÇOCUKLARIN GİZLİLİĞİ
+Uygulama 18 yaşından küçükler için değildir; kayıt ekranı daha küçük bir yaşı kabul etmez. 18 yaşından küçük birinin hesap açtığını öğrenirsek hesabı sileriz.
 
-9. DEĞİŞİKLİKLER
-Bu politika güncellenebilir; önemli değişiklikler Uygulama içinden duyurulur.
+10. DEĞİŞİKLİKLER
+Bu politikayı güncelleyebiliriz. Güncel metin ve güncelleme tarihi her zaman uygulamada ve web sayfamızda yer alır. Verilerini yeni bir amaçla kullanmamız gerekirse seni önceden bilgilendirir, gerekiyorsa iznini isteriz.
 
-10. İLETİŞİM
+11. İLETİŞİM
 Berk Aktuna — <a href="mailto:byte.devstudio@outlook.com">byte.devstudio@outlook.com</a></pre>
 </div>
 </body>

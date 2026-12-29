@@ -27,45 +27,67 @@
   <div class="app">Cepteş</div>
   <h1>Privacy Policy</h1>
   <p><a href="cepetes.html" lang="tr">Türkçe</a> · English · <a href="cepetes-de.html" lang="de">Deutsch</a> · <a href="cepetes-fr.html" lang="fr">Français</a> · <a href="cepetes-es.html" lang="es">Español</a></p>
-  <pre>Last updated: 25.12.2026
+  <pre>Last updated: 29.12.2026
 
-This Privacy Policy explains which data is processed, where and how, when you use the Cepteş app.
+This Privacy Policy explains which of your data is processed when you use Cepteş, why, where and for how long. The person responsible for your data is Berk Aktuna (<a href="mailto:byte.devstudio@outlook.com">byte.devstudio@outlook.com</a>).
 
 1. ACCOUNT DATA
-We collect your full name, email (and Apple/Google sign-in information, if used), date of birth and gender selection. Firebase Authentication is used to verify your identity. Your partner cannot see your date of birth or gender selection; they can see your name.
+We collect your name, your email address (and your Apple/Google sign-in information, if used), your date of birth and your gender selection. These are required to create an account: your date of birth is used to apply the age limit, and your gender selection to show you the health screens that suit you. Firebase Authentication is used to verify your identity. The random user ID assigned to you, the permissions you give and the times you gave them are also stored. Your partner sees your name; they cannot see your date of birth, gender selection or email.
 
-2. DATA SHARED WITH YOUR PARTNER
-Your relationship date, memories and their photos, Snap photos, chores and points, expenses, shopping list, wish list and playlist, special days, shared calendar plans, drawings, game moves and answers, your shared virtual pet, your mood selection for the day (no history is kept), daily question answers and in-app notifications are stored in Firebase Firestore/Storage; only you and the partner you are paired with can access them. If you allow notifications, your phone's notification address (Firebase Cloud Messaging) and your app language are stored so that we can deliver notifications from your partner in your language; they are deleted when you delete your account. If you turn on the lock screen card, the name of your next plan appears on your phone's lock screen. If you report content, your identity, the content and the reason you chose are recorded for review; your partner cannot see this.
+2. DATA YOU SHARE WITH YOUR PARTNER
+Your relationship date, memories and their photos, Snap photos, chores and points, expenses, shopping list, wish list and playlist, special days, shared calendar plans, drawings, game moves and answers, your shared virtual pet, your mood selection for the day (no history is kept), daily question answers and in-app notifications are stored on Firebase servers and shown to the two people in that connection. Your partner may also enter information about you when adding a memory, photo or note; it is stored in the same way.
+Your photos are re-saved before they are uploaded; the location where they were taken is not sent.
+You can connect with up to five people. The number of your connections is stored; the people you are connected with, and anyone who enters your invite code, see that you have other connections, but not who they are or what you share with them. If you hide a connection, that information is kept only on your own phone.
+If you allow notifications, your phone's notification address (Firebase Cloud Messaging), your phone type and your app language are stored so that we can deliver notifications from your partner. If you turn on the lock screen card, the name of your next plan appears on your phone's lock screen.
+If you report content, your user ID, the IDs of the connection and the content, the reason you chose and the time are recorded; your partner cannot see this.
 
 3. HEALTH DATA
-Your period, pregnancy and health checkup records are stored on your phone. The period and pregnancy screens work only with your explicit consent. If you turn sharing on, your partner sees a notification that your period has started or your estimated due date; this information is written to Firestore. Your period dates are not shared. Health data is not used for advertising.
+Your period, pregnancy and health checkup records are stored on your phone and are not sent to us. These screens work only with your explicit consent. If you separately turn sharing on, the "period has started" notification or your estimated due date is written to Firebase servers and shown to your partner; the time the notification was sent is also recorded. The period dates you enter are not sent. If you withdraw your permission in Settings &gt; Consent &amp; Permissions, the period, pregnancy and health checkup records on your phone, the estimated due date you shared and the period notifications you sent are deleted; only the time the last one was sent remains until it is deleted together with the records of the connection. Health data is not used for advertising.
 
-4. OTHER DATA WE COLLECT
-• Purchase/subscription status (payment card details go directly to Apple/Google Play, not to us). With the Couple plan, the end date of the plan is stored on our server and can be seen by the partner you are paired with.
-• Device and advertising data (iPhone): advertising identifier (App Tracking Transparency permission is requested; if you decline, the app keeps working in the same way)
-• Device and advertising data (Android): to show ads in the free version, Google AdMob processes device and connection information. Your advertising ID is not read and ads are not personalized.
-The App does not request or collect your location.
+4. OTHER DATA
+• Subscription: your subscription status and user ID are kept at RevenueCat. We do not see your card details; Apple/Google Play takes the payment. The end date of the Couple plan is stored on our server and can be seen by the partner you are paired with.
+• Advertising (iPhone): to show ads in the free version, Google AdMob processes your device and connection information (such as your IP address). Your advertising identifier is used only if you allow tracking (App Tracking Transparency); if you don't, the app works in the same way.
+• Advertising (Android): to show ads in the free version, Google AdMob processes your device and connection information (such as your IP address). We do not ask for permission to access your advertising ID, and we request that ads are not personalized. Google may use other technical information on your device to limit how often ads appear, for measurement and to prevent fake traffic.
+In the European Economic Area, the United Kingdom and Switzerland, Google's consent screen is shown before any ad is requested; you can change your choice in Settings.
+• Errors and security: if the app crashes, the device model, system version and error details are sent to Firebase Crashlytics with a random installation ID; your name and user ID are not included. Firebase App Check verifies that requests come from the genuine app.
+The App does not ask for location permission and does not record your location. When showing ads, Google may estimate your approximate region from your IP address.
 
-5. THIRD-PARTY SERVICE PROVIDERS
-• Firebase (Google) — authentication, database, file storage, crash reports not linked to your identity (Crashlytics) and app security (App Check)
+5. WHY WE PROCESS YOUR DATA
+• To perform our contract: to run your account, shared records, notifications and subscription.
+• With your explicit consent: period, pregnancy and health checkup records, Snap photos and, if you allow it, your advertising identifier (iPhone). In the European Economic Area, the United Kingdom and Switzerland, storing and reading information on your device for ads also depends on your consent.
+• For our legitimate interests: to fix errors, protect the app against misuse, review reports and fund the free version with ads.
+We do not sell your data. We do not make decisions with legal effect about you by automated systems alone.
+
+6. WHO HAS ACCESS AND WHERE DATA IS STORED
+Only the two people in a connection see its shared records in the app. Data is encrypted in transit and on the server, but it is not end-to-end encrypted: Berk Aktuna can technically access it and does so only to review a report, fix an error or security problem, or fulfill your request.
+These service providers are used:
+• Firebase (Google) — authentication, database, file storage, notifications, crash reports and app security
 • Google AdMob — displaying ads
 • RevenueCat — subscription management
-• Apple — App Store payments
+• Apple — App Store payments and Sign in with Apple
 • Google Play — subscription payments
+The servers of these companies are outside Türkiye. Our database is in the United States, so your data is transferred abroad. The data processing terms of Google and RevenueCat include the European Commission's standard contractual clauses for transfers from the European Economic Area; you can ask us how to access them. If a legally authorized authority requests data, it may also be provided to that authority.
 
-6. STORAGE AND DELETION
-With Settings &gt; Delete Account, your account, your profile and the shared records of your current pairing are permanently deleted for both of you. When you unpair, the shared records are closed to both sides but are not deleted automatically; you can write to the address below to have them deleted.
+7. STORAGE AND DELETION
+Your data is stored for as long as your account is open. With Settings &gt; Delete Account, your account, your profile, your notification address and the shared records of your open connections are permanently deleted for both sides.
+The following are not deleted automatically when an account is deleted:
+• The emptied record of the closed connection: two random user IDs, the invite code and the closing time.
+• Reports: until the review and any legal process are completed.
+• The shared records of pairings you ended earlier: when you unpair, they are closed to both sides; they are kept for a possible complaint or dispute between you until one of you asks for their deletion.
+• The subscription record at RevenueCat: kept to track purchases and refunds until you ask for its deletion.
+You can ask for these to be deleted at any time at <a href="mailto:byte.devstudio@outlook.com">byte.devstudio@outlook.com</a>; we delete them unless there is a legal reason to keep them. Deleting your account does not cancel your subscription.
 
-7. YOUR RIGHTS
-You have the right to request access to, correction of and deletion of your data. For your requests: <a href="mailto:byte.devstudio@outlook.com">byte.devstudio@outlook.com</a>
+8. YOUR RIGHTS
+You can request access to your data, its correction or deletion, and other information about it at <a href="mailto:byte.devstudio@outlook.com">byte.devstudio@outlook.com</a>; we answer free of charge within 30 days at the latest. You can withdraw a permission at any time; this does not affect earlier processing. The full list of your rights in Türkiye is in the KVKK Notice.
+If you are in the European Economic Area, under the GDPR you also have the right to request restriction of processing, to object, to receive your data in a portable format and to lodge a complaint with the competent data protection authority.
 
-8. CHILDREN'S PRIVACY
-The App is not intended for users under the age of 13.
+9. CHILDREN'S PRIVACY
+The app is not for people under 18; the sign-up screen does not accept a younger age. If we learn that someone under 18 has created an account, we delete it.
 
-9. CHANGES
-This policy may be updated; important changes are announced within the App.
+10. CHANGES
+We may update this policy. The current text and the date of the update are always available in the app and on our web page. If we need to use your data for a new purpose, we inform you beforehand and ask for your permission where required.
 
-10. CONTACT
+11. CONTACT
 Berk Aktuna — <a href="mailto:byte.devstudio@outlook.com">byte.devstudio@outlook.com</a></pre>
 </div>
 </body>
